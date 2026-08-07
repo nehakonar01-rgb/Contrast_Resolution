@@ -1,4 +1,4 @@
-# Contrast and Resolution Enhancement Project
+# Medical Image Enhancement using Deep Learning Project
 
 This repository contains a notebook-based workflow for image contrast enhancement and super-resolution experiments using OpenCV, NumPy, Matplotlib, TensorFlow, and TensorFlow Hub.
 
